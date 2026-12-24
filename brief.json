@@ -1,0 +1,39 @@
+{
+  "nome": "Naldo Studio de Revestimento",
+  "instagram": "@joseaivonaldo",
+  "instagram_nome": "joseaivonaldo",
+  "instagram_url": "https://www.instagram.com/joseaivonaldo/",
+  "o_que_faz": "Assentamento técnico de porcelanato, grandes formatos, pisos, revestimentos e acabamentos de precisão milimétrica.",
+  "local": "Bairro São Bento, Sorocaba - SP",
+  "google_maps_url": "https://www.google.com/maps/search/?api=1&query=S%C3%A3o+Bento,+Sorocaba+-+SP",
+  "acao_principal": "Solicitar orçamento",
+  "whatsapp": {
+    "numero": "5515988007483",
+    "exibicao": "+55 15 98800-7483",
+    "url": "https://wa.me/5515988007483"
+  },
+  "direcao": {
+    "carater": "Preciso, técnico, calmo",
+    "mundo": "Porcelanato acetinado, travertino natural, concreto cru, nível a laser e juntas de 01.0 mm",
+    "assinatura": "Cota técnica 01.0 mm"
+  },
+  "copy": {
+    "revelacao_final": "Naldo Revestimentos — ligue pra nós, a sua obra agradece.",
+    "frases_editoriais": [
+      "A diferença está no milímetro.",
+      "Antes da cola, vem a leitura.",
+      "O piso não é o fundo. É parte da arquitetura."
+    ],
+    "numeros_permitidos": [
+      "01.0 mm",
+      "4 etapas",
+      "5 passos",
+      "55 15 98800-7483"
+    ]
+  },
+  "midia": {
+    "video": "pronto",
+    "video_arquivo": "./public/video-obra.mp4",
+    "fotos": ["do-video"]
+  }
+}
