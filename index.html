@@ -1,0 +1,602 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>document.documentElement.classList.add("js");</script>
+  <title>Naldo Studio de Revestimento · Porcelanatos e pisos em Sorocaba</title>
+  <meta name="description" content="Naldo Studio de Revestimento (@joseaivonaldo / @perfectpisos) no Bairro São Bento, Sorocaba - SP. Assentamento técnico de porcelanato, grandes formatos, pisos e acabamentos com precisão de 01.0 mm.">
+  <meta property="og:title" content="Naldo Studio de Revestimento · @joseaivonaldo">
+  <meta property="og:description" content="Assentamento técnico de porcelanato, grandes formatos, pisos e revestimentos com precisão milimétrica em Sorocaba - SP.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#0d0d0c">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "HomeAndConstructionBusiness",
+    "name": "Naldo Studio de Revestimento",
+    "url": "https://naldo-studio-revestimento.vercel.app/",
+    "telephone": "+55-15-98800-7483",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Sorocaba",
+      "addressRegion": "SP",
+      "addressCountry": "BR",
+      "streetAddress": "Bairro São Bento"
+    },
+    "sameAs": [
+      "https://www.instagram.com/joseaivonaldo/"
+    ],
+    "creator": {
+      "@type": "Organization",
+      "name": "Edilson Digital Studio",
+      "url": "https://edilson-digital-studio.vercel.app/",
+      "founder": {
+        "@type": "Person",
+        "name": "Edilson de Campos da Silva",
+        "jobTitle": "CEO"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+
+<header class="topo">
+  <a href="#inicio" class="marca" aria-label="Naldo Studio de Revestimento, início">
+    <span class="marca-nome">Naldo</span>
+    <span class="marca-sub">Studio de Revestimento</span>
+  </a>
+
+  <nav class="menu" id="menu" aria-label="Navegação principal">
+    <a href="#obras">Obras</a>
+    <a href="#metodo">Método</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <a href="#orcamento" class="botao botao--topo">Solicitar orçamento</a>
+  <button class="menu-botao" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+</header>
+
+<main>
+
+  <!-- 1. Hero cinematográfico controlado pelo scroll -->
+  <section id="inicio" class="cine" style="--altura: 450svh" aria-label="Apresentação cinematográfica da obra">
+    <div class="cine-palco">
+      <div class="cine-midia">
+        <video
+          id="hero-video"
+          class="cine-video"
+          src="./public/video-obra.mp4"
+          muted
+          playsinline
+          preload="auto"
+          aria-label="Percurso contínuo da obra crua até o acabamento revestido completo"
+        ></video>
+      </div>
+
+      <div class="cine-sombra cine-sombra--topo"></div>
+      <div class="cine-sombra cine-sombra--esquerda"></div>
+      <div class="cine-sombra cine-sombra--direita"></div>
+      <div class="cine-sombra cine-sombra--base"></div>
+      <div class="cine-sombra cine-sombra--final"></div>
+
+      <div class="momento momento--primeiro" data-de="0" data-ate="0.24" data-lado="esquerda">
+        <h1>Precisão milimétrica em cada revestimento</h1>
+        <p class="apoio">Porcelanatos, grandes formatos e acabamentos técnicos no Bairro São Bento, Sorocaba.</p>
+        <div class="acoes">
+          <a href="#orcamento" class="botao botao--claro">Solicitar orçamento</a>
+          <a href="#obras" class="botao botao--sobre-video">Ver obras</a>
+        </div>
+      </div>
+
+      <div class="momento momento--direita" data-de="0.27" data-ate="0.51" data-lado="direita">
+        <p class="destaque">Antes da cola, vem a leitura.</p>
+        <p class="destaque-apoio">Alinhamento, esquadro, caimento e paginação planejados antes da primeira peça tocar o chão.</p>
+      </div>
+
+      <div class="momento" data-de="0.55" data-ate="0.76" data-lado="esquerda">
+        <p class="destaque">O piso não é o fundo. É parte da arquitetura.</p>
+      </div>
+
+      <div class="momento momento--final" data-de="0.80" data-ate="1" data-lado="centro">
+        <p class="destaque">Naldo Revestimentos — ligue pra nós, a sua obra agradece.</p>
+        <div class="acoes">
+          <a href="#orcamento" class="botao botao--claro">Solicitar orçamento</a>
+          <a class="botao botao--sobre-video" data-whats href="https://wa.me/5515988007483" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="cine-hud">
+        <div class="cine-progresso-bloco">
+          <span id="cine-fase" class="cine-fase">01 · Obra crua</span>
+          <div class="cine-trilha" aria-hidden="true">
+            <div id="cine-barra" class="cine-barra"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Precisão como linguagem -->
+  <section id="precisao" class="secao" data-secao="frase">
+    <div class="contem">
+      <div class="precisao-grade" data-revelar>
+        <div>
+          <p class="cota-medida" aria-label="Tolerância técnica de um milímetro">01.0 mm</p>
+          <p class="cota-nota">Tolerância de junta, encontro e nivelamento aplicada do primeiro eixo ao último recorte.</p>
+        </div>
+        <div>
+          <h2 class="sr-only">Precisão como linguagem</h2>
+          <p class="frase-grande">A diferença está no milímetro.</p>
+          <p>Quando o plano do piso respeita o projeto arquitetônico, as linhas somem no conjunto e o ambiente ganha continuidade. Trabalhamos com leitura prévia de obra, nível a laser e execução limpa para manter cada peça no plano exato.</p>
+        </div>
+      </div>
+
+      <ul class="pilares-precisao" data-revelar>
+        <li>
+          <h3>Alinhamento</h3>
+          <p>Eixos contínuos ligando salas, corredores, escadas e áreas externas sem desvios visuais.</p>
+        </li>
+        <li>
+          <h3>Paginação</h3>
+          <p>Distribuição simétrica das peças para valorizar grandes formatos e eliminar tiras estreitas.</p>
+        </li>
+        <li>
+          <h3>Recortes</h3>
+          <p>Encaixes exatos em esquadrias, ralos ocultos, nichos, registros e meias-esquadrias.</p>
+        </li>
+        <li>
+          <h3>Caimentos</h3>
+          <p>Inclinação calculada em boxes, varandas e decks de piscina para escoamento silencioso.</p>
+        </li>
+        <li>
+          <h3>Juntas</h3>
+          <p>Abertura constante de 01.0 mm com planicidade rigorosa e rejuntamento uniforme.</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 3. Comparador interativo · Antes e precisão -->
+  <section id="obras" class="secao secao--superficie" data-secao="comparador">
+    <div class="contem">
+      <div class="comparador-cabeca" data-revelar>
+        <div>
+          <h2>Antes e precisão</h2>
+          <p>Arraste o divisor para comparar a obra em concreto e alvenaria crua com o revestimento acabado no mesmo ponto da residência.</p>
+        </div>
+
+        <div class="comparador-abas" role="group" aria-label="Escolher ambiente da comparação">
+          <button type="button" class="comparador-aba" data-cena="piscina" aria-pressed="true">Piscina e fachada</button>
+          <button type="button" class="comparador-aba" data-cena="corredor" aria-pressed="false">Corredor interno</button>
+        </div>
+      </div>
+
+      <div data-revelar>
+        <div id="comparador-palco" class="comparador-palco">
+          <div class="comparador-camada comparador-camada--depois">
+            <video id="comp-depois" src="./public/video-obra.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+          </div>
+          <div class="comparador-camada comparador-camada--antes">
+            <video id="comp-antes" src="./public/video-obra.mp4" muted playsinline preload="auto" aria-hidden="true"></video>
+          </div>
+
+          <span id="comp-etq-antes" class="comparador-etiqueta comparador-etiqueta--antes">Antes · Estrutura crua</span>
+          <span id="comp-etq-depois" class="comparador-etiqueta comparador-etiqueta--depois">Precisão · Revestida e acabada</span>
+
+          <div class="comparador-divisor" aria-hidden="true"></div>
+          <button
+            id="comparador-alca"
+            class="comparador-alca"
+            type="button"
+            role="slider"
+            aria-label="Comparar obra crua e obra revestida"
+            aria-valuemin="4"
+            aria-valuemax="96"
+            aria-valuenow="50"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 3 12 9 6"></polyline>
+              <polyline points="15 6 21 12 15 18"></polyline>
+            </svg>
+          </button>
+        </div>
+
+        <div class="comparador-rodape">
+          <span>Registros reais extraídos da mesma obra executada pelo estúdio.</span>
+          <a class="link" data-instagram data-instagram-label href="https://www.instagram.com/joseaivonaldo/" target="_blank" rel="noopener noreferrer">@joseaivonaldo</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Método em 4 etapas -->
+  <section id="metodo" class="secao" data-secao="passos">
+    <div class="contem">
+      <div class="metodo-cabeca" data-revelar>
+        <h2>Método em quatro etapas</h2>
+        <p>Antes da cola, vem a leitura. Cada obra segue uma sequência clara de conferência, desenho de paginação e controle técnico para entregar resultado consistente.</p>
+      </div>
+
+      <ol class="passos" data-revelar>
+        <li>
+          <h3>Leitura do espaço</h3>
+          <p>Conferência de nível, prumo, esquadro, contrapiso, caimentos e pontos de luz natural antes de definir o início.</p>
+        </li>
+        <li>
+          <h3>Paginação</h3>
+          <p>Definição de eixos principais, sentido das placas e encontros entre ambientes para equilibrar todos os recortes.</p>
+        </li>
+        <li>
+          <h3>Assentamento</h3>
+          <p>Argamassa correta para cada formato, dupla colagem, niveladores calibrados e controle contínuo de planicidade.</p>
+        </li>
+        <li>
+          <h3>Acabamento</h3>
+          <p>Meias-esquadrias limpas, rejuntamento homogêneo, proteção das peças e inspeção final milímetro a milímetro.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- 5. Serviços / Capacidades -->
+  <section id="servicos" class="secao secao--superficie" data-secao="lista">
+    <div class="contem lista-grade">
+      <div class="lista-cabeca" data-revelar>
+        <h2>Serviços e capacidades</h2>
+        <p>O piso não é o fundo. É parte da arquitetura. Executamos desde assentamento residencial completo até detalhamentos em grandes formatos e áreas molhadas.</p>
+        <a href="#orcamento" class="link">Montar briefing de orçamento</a>
+      </div>
+
+      <ul class="itens" data-revelar>
+        <li class="item">
+          <div>
+            <h3>Porcelanato</h3>
+            <p>Assentamento técnico em porcelanatos polidos, acetinados e grandes formatos com planicidade rigorosa em pisos e paredes.</p>
+          </div>
+          <span class="item-escopo">Pisos e paredes</span>
+        </li>
+        <li class="item">
+          <div>
+            <h3>Pisos &amp; revestimentos</h3>
+            <p>Execução completa para salas, cozinhas, banheiros, áreas gourmet, varandas, fachadas e decks de piscina com caimento técnico.</p>
+          </div>
+          <span class="item-escopo">Interno e externo</span>
+        </li>
+        <li class="item">
+          <div>
+            <h3>Recortes &amp; detalhes</h3>
+            <p>Meias-esquadrias precisas, nichos embutidos, escadas revestidas, ralos lineares e ocultos, além de encontros limpos com marcenaria e vidro.</p>
+          </div>
+          <span class="item-escopo">Cortes especiais</span>
+        </li>
+        <li class="item">
+          <div>
+            <h3>Acabamento</h3>
+            <p>Controle de juntas finas, nivelamento sem ressaltos, rejuntamento acrílico ou epóxi e entrega limpa pronta para uso.</p>
+          </div>
+          <span class="item-escopo">Padrão 01.0 mm</span>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- 6. Orçamento Guiado em 5 passos -->
+  <section id="orcamento" class="secao" data-secao="orcamento">
+    <div class="contem orcamento-grade">
+      <div class="orcamento-lateral" data-revelar>
+        <h2>Orçamento guiado</h2>
+        <p>Responda cinco etapas rápidas para organizar o briefing da sua obra e enviar tudo pronto direto no nosso WhatsApp.</p>
+
+        <ol class="orcamento-etapas-lista" aria-label="Etapas do orçamento guiado">
+          <li>
+            <button type="button" data-ir-passo="1" data-estado="ativo">
+              <span><span class="etapa-indice">01</span>Ambiente</span>
+              <span class="etapa-resumo-curto"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" data-ir-passo="2" data-estado="pendente" disabled>
+              <span><span class="etapa-indice">02</span>Principal serviço</span>
+              <span class="etapa-resumo-curto"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" data-ir-passo="3" data-estado="pendente" disabled>
+              <span><span class="etapa-indice">03</span>Fase da obra</span>
+              <span class="etapa-resumo-curto"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" data-ir-passo="4" data-estado="pendente" disabled>
+              <span><span class="etapa-indice">04</span>Dados essenciais</span>
+              <span class="etapa-resumo-curto"></span>
+            </button>
+          </li>
+          <li>
+            <button type="button" data-ir-passo="5" data-estado="pendente" disabled>
+              <span><span class="etapa-indice">05</span>Resumo e envio</span>
+              <span class="etapa-resumo-curto"></span>
+            </button>
+          </li>
+        </ol>
+      </div>
+
+      <div id="wizard-orcamento" class="wizard" data-revelar>
+        <div class="wizard-topo">
+          <span id="wizard-contador" class="wizard-contador">Passo 1 de 5</span>
+        </div>
+        <div class="wizard-trilha" aria-hidden="true">
+          <div id="wizard-progresso" class="wizard-progresso"></div>
+        </div>
+
+        <!-- Passo 1 -->
+        <div class="wizard-passo ativo" data-passo="1">
+          <h3>Qual ambiente vai receber o revestimento</h3>
+          <p class="wizard-instrucao">Escolha o espaço principal da sua obra ou reforma.</p>
+          <div class="opcoes-grade" role="radiogroup" aria-label="Ambiente da obra">
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="ambiente" data-valor="Banheiro">
+              <span>Banheiro</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="ambiente" data-valor="Cozinha">
+              <span>Cozinha</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="ambiente" data-valor="Área gourmet">
+              <span>Área gourmet</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="ambiente" data-valor="Casa/apartamento completo">
+              <span>Casa/apartamento completo</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="ambiente" data-valor="Outro espaço">
+              <span>Outro espaço</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+          </div>
+          <div id="outro-espaco-wrap" class="outro-espaco-wrap campo" hidden>
+            <label for="input-outro-espaco">Qual espaço (opcional)</label>
+            <input id="input-outro-espaco" type="text" placeholder="Ex.: área de piscina, fachada, escada ou sala comercial">
+          </div>
+        </div>
+
+        <!-- Passo 2 -->
+        <div class="wizard-passo" data-passo="2">
+          <h3>Qual é o principal serviço</h3>
+          <p class="wizard-instrucao">Selecione o tipo de execução que melhor descreve o projeto.</p>
+          <div class="opcoes-grade" role="radiogroup" aria-label="Principal serviço">
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="servico" data-valor="Porcelanato">
+              <span>Porcelanato</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="servico" data-valor="Piso/revestimento">
+              <span>Piso/revestimento</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="servico" data-valor="Grandes formatos">
+              <span>Grandes formatos</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="servico" data-valor="Acabamentos/detalhes">
+              <span>Acabamentos/detalhes</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Passo 3 -->
+        <div class="wizard-passo" data-passo="3">
+          <h3>Em que fase está a obra</h3>
+          <p class="wizard-instrucao">Isso ajuda a programar a leitura do espaço e o calendário de assentamento.</p>
+          <div class="opcoes-grade" role="radiogroup" aria-label="Fase da obra">
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="fase" data-valor="Planejamento">
+              <span>Planejamento</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="fase" data-valor="Obra em andamento">
+              <span>Obra em andamento</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="fase" data-valor="Pronta para assentamento">
+              <span>Pronta para assentamento</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+            <button type="button" class="opcao-btn" role="radio" aria-checked="false" data-campo="fase" data-valor="Reforma">
+              <span>Reforma</span><span class="opcao-marca" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Passo 4 -->
+        <div class="wizard-passo" data-passo="4">
+          <h3>Dados essenciais</h3>
+          <p class="wizard-instrucao">Informe seus dados para concluirmos o resumo e iniciar o atendimento.</p>
+          <div class="campos-grade">
+            <div class="campo">
+              <label for="orc-nome">Nome</label>
+              <input id="orc-nome" type="text" autocomplete="name" placeholder="Seu nome completo" required>
+              <p class="campo-erro" aria-live="polite"></p>
+            </div>
+            <div class="campo">
+              <label for="orc-whatsapp">WhatsApp</label>
+              <input id="orc-whatsapp" type="tel" autocomplete="tel" inputmode="tel" placeholder="(15) 98800-7483" required>
+              <p class="campo-erro" aria-live="polite"></p>
+            </div>
+            <div class="campo campo--inteiro">
+              <label for="orc-cidade">Cidade</label>
+              <input id="orc-cidade" type="text" autocomplete="address-level2" placeholder="Sorocaba - SP" required>
+              <p class="campo-erro" aria-live="polite"></p>
+            </div>
+            <div class="campo campo--inteiro">
+              <label for="orc-obs">Observações (opcional)</label>
+              <textarea id="orc-obs" rows="3" placeholder="Metragem aproximada, formato das peças ou prazo desejado"></textarea>
+            </div>
+          </div>
+        </div>
+
+        <!-- Passo 5 -->
+        <div class="wizard-passo" data-passo="5">
+          <h3>Resumo do briefing</h3>
+          <p class="wizard-instrucao">Confira os dados abaixo e clique para abrir o WhatsApp com a mensagem organizada.</p>
+          <div class="briefing-caixa">
+            <dl class="briefing-lista">
+              <dt>Ambiente</dt><dd id="res-ambiente">—</dd>
+              <dt>Serviço</dt><dd id="res-servico">—</dd>
+              <dt>Fase</dt><dd id="res-fase">—</dd>
+              <dt>Nome</dt><dd id="res-nome">—</dd>
+              <dt>WhatsApp</dt><dd id="res-whatsapp">—</dd>
+              <dt>Cidade</dt><dd id="res-cidade">—</dd>
+              <dt id="res-obs-dt" hidden>Observações</dt><dd id="res-obs" hidden></dd>
+            </dl>
+          </div>
+        </div>
+
+        <p id="wizard-status" class="wizard-status" role="status" aria-live="polite"></p>
+
+        <div class="wizard-acoes">
+          <button id="btn-voltar" type="button" class="botao botao--secundario" hidden>Voltar</button>
+          <div class="wizard-acoes-direita">
+            <button id="btn-copiar-briefing" type="button" class="botao botao--secundario" hidden>Copiar briefing</button>
+            <button id="btn-avancar" type="button" class="botao">Continuar</button>
+            <a id="btn-enviar-whatsapp" class="botao botao--whats" href="https://wa.me/5515988007483" target="_blank" rel="noopener noreferrer" hidden>Enviar briefing no WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Base e Como Chegar -->
+  <section id="contato" class="secao secao--superficie" data-secao="visita">
+    <div class="contem visita-grade">
+      <div data-revelar>
+        <h2>São Bento · Sorocaba / SP</h2>
+        <p>Atendemos obras residenciais e projetos de arquitetura em Sorocaba e região a partir da nossa base no Bairro São Bento.</p>
+
+        <dl class="fatos">
+          <dt>Base</dt>
+          <dd>Bairro São Bento, Sorocaba - SP</dd>
+          <dt>WhatsApp</dt>
+          <dd><a class="link" data-whats href="https://wa.me/5515988007483" target="_blank" rel="noopener noreferrer">+55 15 98800-7483</a></dd>
+          <dt>Instagram</dt>
+          <dd>
+            <a class="link" data-instagram href="https://www.instagram.com/joseaivonaldo/" target="_blank" rel="noopener noreferrer">@joseaivonaldo</a><br>
+            <a class="link" data-instagram href="https://www.instagram.com/joseaivonaldo/" target="_blank" rel="noopener noreferrer">@perfectpisos</a>
+          </dd>
+        </dl>
+
+        <div class="acoes">
+          <a
+            class="botao"
+            data-maps
+            href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%A3o+Bento,+Sorocaba+-+SP"
+            target="_blank"
+            rel="noopener noreferrer"
+          >Como chegar / Abrir no Google Maps</a>
+          <a class="botao botao--secundario" data-whats href="https://wa.me/5515988007483" target="_blank" rel="noopener noreferrer">Conversar no WhatsApp</a>
+          <a class="botao botao--secundario" data-instagram href="https://www.instagram.com/joseaivonaldo/" target="_blank" rel="noopener noreferrer">Abrir Instagram</a>
+        </div>
+      </div>
+
+      <a
+        class="mapa-cartao"
+        data-maps
+        href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%A3o+Bento,+Sorocaba+-+SP"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Abrir Bairro São Bento, Sorocaba - SP no Google Maps"
+        data-revelar
+      >
+        <div class="mapa-svg-wrap" aria-hidden="true">
+          <svg viewBox="0 0 640 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="640" height="400" fill="var(--superficie)"/>
+            <!-- Malha cartográfica arquitetônica -->
+            <g stroke="var(--linha)" stroke-width="1">
+              <line x1="80" y1="0" x2="80" y2="400"/>
+              <line x1="160" y1="0" x2="160" y2="400"/>
+              <line x1="240" y1="0" x2="240" y2="400"/>
+              <line x1="320" y1="0" x2="320" y2="400"/>
+              <line x1="400" y1="0" x2="400" y2="400"/>
+              <line x1="480" y1="0" x2="480" y2="400"/>
+              <line x1="560" y1="0" x2="560" y2="400"/>
+              <line x1="0" y1="80" x2="640" y2="80"/>
+              <line x1="0" y1="160" x2="640" y2="160"/>
+              <line x1="0" y1="240" x2="640" y2="240"/>
+              <line x1="0" y1="320" x2="640" y2="320"/>
+            </g>
+            <!-- Vias esquemáticas da região norte de Sorocaba / São Bento -->
+            <path d="M 0 295 C 120 260, 210 210, 320 198 C 430 186, 520 140, 640 105" stroke="var(--linha-forte)" stroke-width="2.5"/>
+            <path d="M 110 0 C 165 110, 225 180, 320 198 C 415 216, 485 280, 560 400" stroke="var(--linha-forte)" stroke-width="2"/>
+            <path d="M 280 0 L 320 198 L 295 400" stroke="var(--linha)" stroke-width="1.5"/>
+            <!-- Marcador técnico da base -->
+            <circle cx="320" cy="198" r="46" stroke="var(--acento)" stroke-opacity="0.28" stroke-width="1.2"/>
+            <circle cx="320" cy="198" r="18" fill="var(--acento-suave)" stroke="var(--acento)" stroke-width="1.5"/>
+            <circle cx="320" cy="198" r="5" fill="var(--acento)"/>
+            <line x1="320" y1="138" x2="320" y2="152" stroke="var(--acento)" stroke-width="1.2"/>
+            <line x1="320" y1="244" x2="320" y2="258" stroke="var(--acento)" stroke-width="1.2"/>
+            <line x1="260" y1="198" x2="274" y2="198" stroke="var(--acento)" stroke-width="1.2"/>
+            <line x1="366" y1="198" x2="380" y2="198" stroke="var(--acento)" stroke-width="1.2"/>
+          </svg>
+        </div>
+
+        <div class="mapa-rodape">
+          <div>
+            <p class="mapa-local">Bairro São Bento, Sorocaba - SP</p>
+            <p class="mapa-sub">Clique para traçar rota no Google Maps</p>
+          </div>
+          <span class="mapa-coord">Abrir mapa</span>
+        </div>
+      </a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="rodape">
+  <div class="contem">
+    <p class="rodape-marca">Naldo Studio de Revestimento</p>
+
+    <div class="rodape-grade">
+      <div>
+        <p class="rodape-titulo">Base</p>
+        <p>Bairro São Bento</p>
+        <p>Sorocaba - SP</p>
+      </div>
+
+      <div>
+        <p class="rodape-titulo">Navegação</p>
+        <p><a href="#obras">Obras</a></p>
+        <p><a href="#metodo">Método</a></p>
+        <p><a href="#servicos">Serviços</a></p>
+        <p><a href="#orcamento">Solicitar orçamento</a></p>
+      </div>
+
+      <div>
+        <p class="rodape-titulo">Contato direto</p>
+        <p><a data-whats href="https://wa.me/5515988007483" target="_blank" rel="noopener noreferrer">+55 15 98800-7483</a></p>
+        <p>
+          <a data-instagram href="https://www.instagram.com/joseaivonaldo/" target="_blank" rel="noopener noreferrer">@joseaivonaldo</a><br>
+          <a data-instagram href="https://www.instagram.com/joseaivonaldo/" target="_blank" rel="noopener noreferrer">@perfectpisos</a>
+        </p>
+        <p><a data-maps href="https://www.google.com/maps/search/?api=1&amp;query=S%C3%A3o+Bento,+Sorocaba+-+SP" target="_blank" rel="noopener noreferrer">Google Maps</a></p>
+      </div>
+
+      <div>
+        <p class="rodape-titulo">Padrão técnico</p>
+        <p>Juntas de 01.0 mm</p>
+        <p>Porcelanatos e grandes formatos</p>
+      </div>
+    </div>
+
+    <div class="rodape-base">
+      <span>© <span data-ano>2026</span> Naldo Studio de Revestimento · @joseaivonaldo</span>
+      <span>São Bento · Sorocaba / SP · Desenvolvido por <a href="https://edilson-digital-studio.vercel.app/" target="_blank" rel="noopener noreferrer">Edilson Digital Studio</a></span>
+    </div>
+  </div>
+</footer>
+
+<a class="whats" data-whats href="https://wa.me/5515988007483" target="_blank" rel="noopener noreferrer" aria-label="Conversar no WhatsApp +55 15 98800-7483">
+  <svg viewBox="0 0 32 32" aria-hidden="true">
+    <path fill="currentColor" d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.4.7 4.7 1.9 6.7L3 29l6.9-2.1c1.9 1 4 1.6 6.1 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3Zm0 23.1c-1.9 0-3.8-.5-5.4-1.5l-.4-.2-4.1 1.2 1.3-4-.3-.4a10.4 10.4 0 0 1-1.6-5.6C5.5 9.8 10.2 5.2 16 5.2s10.5 4.6 10.5 10.4S21.8 26.1 16 26.1Zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.5-1.6-.9-.8-1.6-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.6.3-.5c.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.8s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4Z"/>
+  </svg>
+</a>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

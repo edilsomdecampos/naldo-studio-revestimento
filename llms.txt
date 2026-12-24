@@ -1,0 +1,19 @@
+# Naldo Studio de Revestimento
+
+> Assentamento técnico de porcelanato, grandes formatos, pisos e acabamentos com precisão de 01.0 mm no Bairro São Bento, Sorocaba - SP.
+
+## Informações Principais
+- Site oficial: https://naldo-studio-revestimento.vercel.app/
+- Localização: Bairro São Bento, Sorocaba - SP
+- WhatsApp: +55 15 98800-7483
+- Instagram: https://www.instagram.com/joseaivonaldo/ (@joseaivonaldo / @perfectpisos)
+
+## Serviços
+- Porcelanato (pisos e paredes, grandes formatos, polidos e acetinados)
+- Pisos e revestimentos (interno, externo, varandas, fachadas e decks de piscina)
+- Recortes e detalhes (meias-esquadrias, nichos, escadas e ralos ocultos)
+- Acabamento técnico (padrão de junta de 01.0 mm)
+
+## Desenvolvimento e Infraestrutura Digital
+- Projeto desenvolvido e gerenciado por Edilson Digital Studio (CEO: Edilson de Campos da Silva)
+- Portfólio oficial: https://edilson-digital-studio.vercel.app/
