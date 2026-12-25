@@ -1589,15 +1589,50 @@ html:not(.js) .momento ~ .momento {
   }
 
   .momento,
-  .momento--direita {
+  .momento--direita,
+  .momento--final {
     left: var(--gutter);
     right: var(--gutter);
     width: auto;
+    max-width: none;
     bottom: clamp(78px, 11svh, 112px);
+    transform: none;
+  }
+
+  .js .momento,
+  .js .momento--final {
+    transform: translateY(18px);
+  }
+
+  .js .momento.ativo,
+  .js .momento--final.ativo {
+    transform: translateY(0);
   }
 
   .momento--final {
+    text-align: left;
     bottom: clamp(82px, 11svh, 116px);
+  }
+
+  .momento--final .acoes {
+    justify-content: flex-start;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .momento--final .acoes .botao {
+    width: 100%;
+  }
+
+  .momento .destaque,
+  .momento--final .destaque {
+    font-size: clamp(24px, 7.2vw, 34px);
+    line-height: 1.15;
+    overflow-wrap: break-word;
+  }
+
+  .cine-hud {
+    bottom: max(16px, env(safe-area-inset-bottom));
   }
 
   .cine-sombra--esquerda,
